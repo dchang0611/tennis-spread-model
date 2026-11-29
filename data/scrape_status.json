@@ -1,14 +1,10 @@
 {
   "success": false,
-  "checked_at": "2026-11-29T16:41:24.597173+00:00",
+  "checked_at": "2026-11-29T17:28:14.008079+00:00",
   "match_date": "2026-11-29",
   "day_label": "Upcoming",
   "surface_lookup_errors": [],
   "surface_failures": [
-    {
-      "match": "Diego Fernandez Flores vs Ignacio Carou",
-      "error": "Event metadata identity mismatch"
-    },
     {
       "match": "Benjamin Perez Mora vs Nicolas Villalon Valdes",
       "error": "Event metadata identity mismatch"
@@ -18,11 +14,11 @@
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Alexander Bernard vs Castaneda Jairo",
+      "match": "Luis Carlos Alvarez vs Timo Legout",
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Luis Carlos Alvarez vs Timo Legout",
+      "match": "Alexander Bernard vs Castaneda Jairo",
       "error": "Event metadata identity mismatch"
     },
     {
@@ -62,6 +58,10 @@
       "error": "Event metadata identity mismatch"
     },
     {
+      "match": "Filippo Francesco Garbero vs Maxim Zhukov",
+      "error": "Event metadata identity mismatch"
+    },
+    {
       "match": "Vardan Manukyan vs Matteo Sciahbasi",
       "error": "Event metadata identity mismatch"
     },
@@ -78,7 +78,15 @@
       "error": "Event metadata identity mismatch"
     },
     {
+      "match": "Ben Jones vs Joshua Sheehy",
+      "error": "Event metadata identity mismatch"
+    },
+    {
       "match": "Oliver Okonkwo vs Niklas Guttau",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Viktor Frydrych vs Cem Ilkel",
       "error": "Event metadata identity mismatch"
     },
     {
@@ -91,6 +99,14 @@
     },
     {
       "match": "Dominik Recek vs Josip Simundza",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Marwan Ehab vs Anton Chekhov",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Christopher Papa vs Kacper Szymkowiak",
       "error": "Event metadata identity mismatch"
     },
     {
@@ -158,6 +174,10 @@
       "error": "Event metadata identity mismatch"
     },
     {
+      "match": "Maxime Janvier vs Breno Braga",
+      "error": "Event metadata identity mismatch"
+    },
+    {
       "match": "Joao Victor Couto Loureiro vs Federico Agustin Gomez",
       "error": "Event metadata identity mismatch"
     },
@@ -211,6 +231,10 @@
     },
     {
       "match": "Matteo Covato vs Facundo Mena",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Ivan Dreycopp vs Milledge Cossu",
       "error": "Event metadata identity mismatch"
     },
     {
@@ -295,13 +319,12 @@
     }
   ],
   "surface_assignments": [],
-  "events_found": 72,
+  "events_found": 78,
   "events": [
-    "Diego Fernandez Flores vs Ignacio Carou",
     "Benjamin Perez Mora vs Nicolas Villalon Valdes",
     "Jayson Blando vs Axel Nefve",
-    "Alexander Bernard vs Castaneda Jairo",
     "Luis Carlos Alvarez vs Timo Legout",
+    "Alexander Bernard vs Castaneda Jairo",
     "Ignacio Antonio Becerra Otarola vs Lawrence Bataljin",
     "Vitor Costa Goncalves vs Federico Aguilar Cardozo",
     "Federico Zeballos vs Jeffrey Fradkin",
@@ -311,14 +334,19 @@
     "Joshua Charlton vs Rares Teodor Pieleanu",
     "Vladislav Melnic vs Lorenzo Rottoli",
     "Wojciech Marek vs Jannik Maute",
+    "Filippo Francesco Garbero vs Maxim Zhukov",
     "Vardan Manukyan vs Matteo Sciahbasi",
     "Matteo Fondriest vs Miles Jones",
     "Bruno Pujol Navarro vs Leo Raquillet",
     "Tomas Curras Abasolo vs Benjamin Pietri",
+    "Ben Jones vs Joshua Sheehy",
     "Oliver Okonkwo vs Niklas Guttau",
+    "Viktor Frydrych vs Cem Ilkel",
     "Michael Vrbensky vs Martin Borisiouk",
     "Brian Bozemoj vs Gavin Young",
     "Dominik Recek vs Josip Simundza",
+    "Marwan Ehab vs Anton Chekhov",
+    "Christopher Papa vs Kacper Szymkowiak",
     "Jack Loge vs Mathys Braun",
     "Federico Arnaboldi vs Oleksii Krutykh",
     "Ryan Peniston vs Georgii Kravchenko",
@@ -335,6 +363,7 @@
     "Andrej Martin vs Duncan Chan",
     "Hynek Barton vs Robin Catry",
     "Bruno Fernandez vs Ryan Dickerson",
+    "Maxime Janvier vs Breno Braga",
     "Joao Victor Couto Loureiro vs Federico Agustin Gomez",
     "Matt Kuhar vs Daniel Dutra da Silva",
     "Matias Soto vs Preston Brown",
@@ -349,6 +378,7 @@
     "Stefan Kozlov vs Johan Nikles",
     "Nicolas Jarry vs Juan Pablo Ficovich",
     "Matteo Covato vs Facundo Mena",
+    "Ivan Dreycopp vs Milledge Cossu",
     "Dimitris Sakellaridis vs Pavlos Tsitsipas",
     "Andres Martin vs Alexander Vasilev",
     "Jacopo Vasami vs Michael Geerts",
@@ -373,7 +403,7 @@
   "spread_markets_found": 0,
   "parser_failures": [],
   "already_live_events": [],
-  "unique_event_pages": 72,
+  "unique_event_pages": 78,
   "unpriced_spread_markets": [],
   "executable_spread_markets": 0,
   "matches_parsed": 0,
