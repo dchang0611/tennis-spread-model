@@ -1,6 +1,6 @@
 {
   "success": false,
-  "checked_at": "2026-11-30T20:44:31.006242+00:00",
+  "checked_at": "2026-11-30T22:00:26.126720+00:00",
   "match_date": "2026-11-30",
   "day_label": "Upcoming",
   "surface_lookup_errors": [],
@@ -174,27 +174,7 @@
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Joao Victor Couto Loureiro vs Federico Agustin Gomez",
-      "error": "Event metadata identity mismatch"
-    },
-    {
       "match": "Alafia ayeni vs Paulo Andre Saraiva Dos Santos",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Matias Soto vs Preston Brown",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Lucio Ratti vs Benjamin Torrealba",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Igor Marcondes vs Thomas Fancutt",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Benjamin Perez vs Nicolas Kicker",
       "error": "Event metadata identity mismatch"
     },
     {
@@ -222,6 +202,26 @@
       "error": "Event metadata identity mismatch"
     },
     {
+      "match": "Lucio Ratti vs Benjamin Torrealba",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Matias Soto vs Preston Brown",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Igor Marcondes vs Thomas Fancutt",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Joao Victor Couto Loureiro vs Federico Agustin Gomez",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Benjamin Perez vs Nicolas Kicker",
+      "error": "Event metadata identity mismatch"
+    },
+    {
       "match": "Gabriel Ghetu vs Geoffrey Blancaneaux",
       "error": "Event metadata identity mismatch"
     },
@@ -230,7 +230,7 @@
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Alejo Sanchez Quilez vs Oleksandr Ovcharenko",
+      "match": "Svyatoslav Gulin vs Yanaki Milev",
       "error": "Event metadata identity mismatch"
     },
     {
@@ -291,21 +291,21 @@
     "Ivan Marrero Curbelo vs Marwan Ehab",
     "Cannon Kingsley vs Lui Maxted",
     "Bruno Fernandez vs Ryan Dickerson",
-    "Joao Victor Couto Loureiro vs Federico Agustin Gomez",
     "Alafia ayeni vs Paulo Andre Saraiva Dos Santos",
-    "Matias Soto vs Preston Brown",
-    "Lucio Ratti vs Benjamin Torrealba",
-    "Igor Marcondes vs Thomas Fancutt",
-    "Benjamin Perez vs Nicolas Kicker",
     "Felipe Meligeni Alves vs Juan Sebastian Gomez",
     "Andrey Chepelev vs Radu David Turcanu",
     "Johan Alexander Rodriguez vs Lucas Andrade Da Silva",
     "Miguel Tobon vs Juan Sebastian Osorio",
     "Stefan Kozlov vs Johan Nikles",
     "Matteo Covato vs Facundo Mena",
+    "Lucio Ratti vs Benjamin Torrealba",
+    "Matias Soto vs Preston Brown",
+    "Igor Marcondes vs Thomas Fancutt",
+    "Joao Victor Couto Loureiro vs Federico Agustin Gomez",
+    "Benjamin Perez vs Nicolas Kicker",
     "Gabriel Ghetu vs Geoffrey Blancaneaux",
     "Saba Purtseladze vs Filip Jeff Planinsek",
-    "Alejo Sanchez Quilez vs Oleksandr Ovcharenko",
+    "Svyatoslav Gulin vs Yanaki Milev",
     "Daniel Siniakov vs Hunter Heck",
     "Marek Gengel vs Tadeas Paroulek",
     "Milos Karol vs Sebastian Sorger"
