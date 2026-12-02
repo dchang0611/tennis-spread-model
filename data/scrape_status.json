@@ -1,6 +1,6 @@
 {
   "success": false,
-  "checked_at": "2026-12-02T05:21:41.875908+00:00",
+  "checked_at": "2026-12-02T06:35:49.372397+00:00",
   "match_date": "2026-12-01",
   "day_label": "Upcoming",
   "surface_lookup_errors": [],
@@ -118,6 +118,10 @@
       "error": "Event metadata identity mismatch"
     },
     {
+      "match": "Stefan Horia Haita vs Samuel Heredia",
+      "error": "Event metadata identity mismatch"
+    },
+    {
       "match": "Igor Marcondes vs Diego Fernandez Flores",
       "error": "Event metadata identity mismatch"
     },
@@ -184,10 +188,18 @@
     {
       "match": "Lorenzo Claverie vs Facundo Mena",
       "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Radu David Turcanu vs Miguel Tobon",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Franco Agamenone vs Sergio Luis Hernandez Ramirez",
+      "error": "Event metadata identity mismatch"
     }
   ],
   "surface_assignments": [],
-  "events_found": 45,
+  "events_found": 48,
   "events": [
     "Luca Castagnola vs Benjamin Pietri",
     "Yshai Oliel vs Leo Raquillet",
@@ -217,6 +229,7 @@
     "Felipe Meligeni Alves vs Alan Magadan",
     "Paulo Andre Saraiva Dos Santos vs Ryan Dickerson",
     "Maxime Janvier vs Gonzalo Villanueva",
+    "Stefan Horia Haita vs Samuel Heredia",
     "Igor Marcondes vs Diego Fernandez Flores",
     "Ignacio Monzon vs Nicolas Jarry",
     "Alexander Vasilev vs Oleksii Krutykh",
@@ -233,12 +246,14 @@
     "Lucio Ratti vs Ivan Dreycopp",
     "Matias Soto vs Axel Nefve",
     "Javier Barranco Cosano vs Federico Agustin Gomez",
-    "Lorenzo Claverie vs Facundo Mena"
+    "Lorenzo Claverie vs Facundo Mena",
+    "Radu David Turcanu vs Miguel Tobon",
+    "Franco Agamenone vs Sergio Luis Hernandez Ramirez"
   ],
   "spread_markets_found": 0,
   "parser_failures": [],
   "already_live_events": [],
-  "unique_event_pages": 45,
+  "unique_event_pages": 48,
   "unpriced_spread_markets": [],
   "executable_spread_markets": 0,
   "matches_parsed": 0,
