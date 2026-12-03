@@ -1,10 +1,34 @@
 {
   "success": false,
-  "checked_at": "2026-12-02T06:35:49.372397+00:00",
-  "match_date": "2026-12-01",
+  "checked_at": "2026-12-03T09:44:30.561365+00:00",
+  "match_date": "2026-12-03",
   "day_label": "Upcoming",
   "surface_lookup_errors": [],
   "surface_failures": [
+    {
+      "match": "Daniel Rincon vs Benito Sanchez Martinez",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Gavin Young vs Kenta Miyoshi",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Michael Vrbensky vs Tadeas Paroulek",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Leo Borg vs Giles Hussey",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Marwan Ehab vs Anton Arzhankin",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Alejo Sanchez Quilez vs Imanol Lopez Morillo",
+      "error": "Event metadata identity mismatch"
+    },
     {
       "match": "Luca Castagnola vs Benjamin Pietri",
       "error": "Event metadata identity mismatch"
@@ -18,31 +42,11 @@
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Jiri Cizek vs Lorenzo Angelini",
+      "match": "Vadym Ursu vs Lui Maxted",
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Gabriel Ghetu vs Geoffrey Blancaneaux",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Saba Purtseladze vs Filip Jeff Planinsek",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Thomas Faurel vs Kalin Ivanovski",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Svyatoslav Gulin vs Yanaki Milev",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Faris Zakaria vs Viktor Durasovic",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Alejo Sanchez Quilez vs Imanol Lopez Morillo",
+      "match": "Matthew William Donald vs Daniel Siniakov",
       "error": "Event metadata identity mismatch"
     },
     {
@@ -50,83 +54,7 @@
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Aidan McHugh vs Johannus Monday",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Nikita Bilozertsev vs Luka Talan Lopatic",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Daniel Siniakov vs Hunter Heck",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Marek Gengel vs Tadeas Paroulek",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Matthew William Donald vs Michal Milko",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Hazem Naw vs Jelle Sels",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Filip Misolic vs Karim Bennani",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Milos Karol vs Sebastian Sorger",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Robin Catry vs Petr Brunclik",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Duncan Chan vs Max Wiskandt",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Jack Loge vs Radu Albot",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Ivan Ivanov vs Carlo Alberto Caniato",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Matt Kuhar vs Carlos Maria Zarate",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Stefan Kozlov vs Murkel Dellien",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Felipe Meligeni Alves vs Alan Magadan",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Paulo Andre Saraiva Dos Santos vs Ryan Dickerson",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Maxime Janvier vs Gonzalo Villanueva",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Stefan Horia Haita vs Samuel Heredia",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Igor Marcondes vs Diego Fernandez Flores",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Ignacio Monzon vs Nicolas Jarry",
+      "match": "Jiri Cizek vs Lorenzo Angelini",
       "error": "Event metadata identity mismatch"
     },
     {
@@ -138,54 +66,6 @@
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Daniel Rincon vs Benito Sanchez Martinez",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Daniel de Jonge vs Kai Wehnelt",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Lorenzo Rottoli vs Kilian Feldbausch",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Peter Makk vs Alexandr Binda",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Adrian Oetzbach vs Matyas Cerny",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Leo Borg vs Giles Hussey",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Marwan Ehab vs Anton Arzhankin",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Gavin Young vs Kenta Miyoshi",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Vadym Ursu vs Lui Maxted",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Lucio Ratti vs Ivan Dreycopp",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Matias Soto vs Axel Nefve",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Javier Barranco Cosano vs Federico Agustin Gomez",
-      "error": "Event metadata identity mismatch"
-    },
-    {
       "match": "Lorenzo Claverie vs Facundo Mena",
       "error": "Event metadata identity mismatch"
     },
@@ -194,66 +74,111 @@
       "error": "Event metadata identity mismatch"
     },
     {
+      "match": "Javier Barranco Cosano vs Federico Agustin Gomez",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Johan Alexander Rodriguez vs Valerio Aboian",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Lucio Ratti vs Ivan Dreycopp",
+      "error": "Event metadata identity mismatch"
+    },
+    {
       "match": "Franco Agamenone vs Sergio Luis Hernandez Ramirez",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Matias Soto vs Axel Nefve",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Alessio Vasquez Gehrke vs Nicolas Kicker",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Thomas Faurel vs Johannus Monday",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Jack Loge vs Luka Talan Lopatic",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Svyatoslav Gulin vs Viktor Durasovic",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Hazem Naw vs Filip Misolic",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Max Wiskandt vs Ivan Ivanov",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Robin Catry vs Milos Karol",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Igor Marcondes vs Carlos Maria Zarate",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Paulo Andre Saraiva Dos Santos vs Gonzalo Villanueva",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Stefan Kozlov vs Stefan Horia Haita",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Felipe Meligeni Alves vs Nicolas Jarry",
       "error": "Event metadata identity mismatch"
     }
   ],
   "surface_assignments": [],
-  "events_found": 48,
+  "events_found": 33,
   "events": [
+    "Daniel Rincon vs Benito Sanchez Martinez",
+    "Gavin Young vs Kenta Miyoshi",
+    "Michael Vrbensky vs Tadeas Paroulek",
+    "Leo Borg vs Giles Hussey",
+    "Marwan Ehab vs Anton Arzhankin",
+    "Alejo Sanchez Quilez vs Imanol Lopez Morillo",
     "Luca Castagnola vs Benjamin Pietri",
     "Yshai Oliel vs Leo Raquillet",
     "Miles Jones vs Menelaos Efstathiou",
-    "Jiri Cizek vs Lorenzo Angelini",
-    "Gabriel Ghetu vs Geoffrey Blancaneaux",
-    "Saba Purtseladze vs Filip Jeff Planinsek",
-    "Thomas Faurel vs Kalin Ivanovski",
-    "Svyatoslav Gulin vs Yanaki Milev",
-    "Faris Zakaria vs Viktor Durasovic",
-    "Alejo Sanchez Quilez vs Imanol Lopez Morillo",
+    "Vadym Ursu vs Lui Maxted",
+    "Matthew William Donald vs Daniel Siniakov",
     "Jacopo Bilardo vs Demetris Azoidis",
-    "Aidan McHugh vs Johannus Monday",
-    "Nikita Bilozertsev vs Luka Talan Lopatic",
-    "Daniel Siniakov vs Hunter Heck",
-    "Marek Gengel vs Tadeas Paroulek",
-    "Matthew William Donald vs Michal Milko",
-    "Hazem Naw vs Jelle Sels",
-    "Filip Misolic vs Karim Bennani",
-    "Milos Karol vs Sebastian Sorger",
-    "Robin Catry vs Petr Brunclik",
-    "Duncan Chan vs Max Wiskandt",
-    "Jack Loge vs Radu Albot",
-    "Ivan Ivanov vs Carlo Alberto Caniato",
-    "Matt Kuhar vs Carlos Maria Zarate",
-    "Stefan Kozlov vs Murkel Dellien",
-    "Felipe Meligeni Alves vs Alan Magadan",
-    "Paulo Andre Saraiva Dos Santos vs Ryan Dickerson",
-    "Maxime Janvier vs Gonzalo Villanueva",
-    "Stefan Horia Haita vs Samuel Heredia",
-    "Igor Marcondes vs Diego Fernandez Flores",
-    "Ignacio Monzon vs Nicolas Jarry",
+    "Jiri Cizek vs Lorenzo Angelini",
     "Alexander Vasilev vs Oleksii Krutykh",
     "Pavlos Tsitsipas vs Ryan Peniston",
-    "Daniel Rincon vs Benito Sanchez Martinez",
-    "Daniel de Jonge vs Kai Wehnelt",
-    "Lorenzo Rottoli vs Kilian Feldbausch",
-    "Peter Makk vs Alexandr Binda",
-    "Adrian Oetzbach vs Matyas Cerny",
-    "Leo Borg vs Giles Hussey",
-    "Marwan Ehab vs Anton Arzhankin",
-    "Gavin Young vs Kenta Miyoshi",
-    "Vadym Ursu vs Lui Maxted",
-    "Lucio Ratti vs Ivan Dreycopp",
-    "Matias Soto vs Axel Nefve",
-    "Javier Barranco Cosano vs Federico Agustin Gomez",
     "Lorenzo Claverie vs Facundo Mena",
     "Radu David Turcanu vs Miguel Tobon",
-    "Franco Agamenone vs Sergio Luis Hernandez Ramirez"
+    "Javier Barranco Cosano vs Federico Agustin Gomez",
+    "Johan Alexander Rodriguez vs Valerio Aboian",
+    "Lucio Ratti vs Ivan Dreycopp",
+    "Franco Agamenone vs Sergio Luis Hernandez Ramirez",
+    "Matias Soto vs Axel Nefve",
+    "Alessio Vasquez Gehrke vs Nicolas Kicker",
+    "Thomas Faurel vs Johannus Monday",
+    "Jack Loge vs Luka Talan Lopatic",
+    "Svyatoslav Gulin vs Viktor Durasovic",
+    "Hazem Naw vs Filip Misolic",
+    "Max Wiskandt vs Ivan Ivanov",
+    "Robin Catry vs Milos Karol",
+    "Igor Marcondes vs Carlos Maria Zarate",
+    "Paulo Andre Saraiva Dos Santos vs Gonzalo Villanueva",
+    "Stefan Kozlov vs Stefan Horia Haita",
+    "Felipe Meligeni Alves vs Nicolas Jarry"
   ],
   "spread_markets_found": 0,
   "parser_failures": [],
   "already_live_events": [],
-  "unique_event_pages": 48,
+  "unique_event_pages": 33,
   "unpriced_spread_markets": [],
   "executable_spread_markets": 0,
   "matches_parsed": 0,
