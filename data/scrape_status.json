@@ -1,28 +1,16 @@
 {
   "success": false,
-  "checked_at": "2026-12-03T09:44:30.561365+00:00",
+  "checked_at": "2026-12-03T11:00:54.938630+00:00",
   "match_date": "2026-12-03",
   "day_label": "Upcoming",
   "surface_lookup_errors": [],
   "surface_failures": [
     {
-      "match": "Daniel Rincon vs Benito Sanchez Martinez",
+      "match": "Vadym Ursu vs Lui Maxted",
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Gavin Young vs Kenta Miyoshi",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Michael Vrbensky vs Tadeas Paroulek",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Leo Borg vs Giles Hussey",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Marwan Ehab vs Anton Arzhankin",
+      "match": "Matthew William Donald vs Daniel Siniakov",
       "error": "Event metadata identity mismatch"
     },
     {
@@ -39,14 +27,6 @@
     },
     {
       "match": "Miles Jones vs Menelaos Efstathiou",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Vadym Ursu vs Lui Maxted",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Matthew William Donald vs Daniel Siniakov",
       "error": "Event metadata identity mismatch"
     },
     {
@@ -139,19 +119,14 @@
     }
   ],
   "surface_assignments": [],
-  "events_found": 33,
+  "events_found": 28,
   "events": [
-    "Daniel Rincon vs Benito Sanchez Martinez",
-    "Gavin Young vs Kenta Miyoshi",
-    "Michael Vrbensky vs Tadeas Paroulek",
-    "Leo Borg vs Giles Hussey",
-    "Marwan Ehab vs Anton Arzhankin",
+    "Vadym Ursu vs Lui Maxted",
+    "Matthew William Donald vs Daniel Siniakov",
     "Alejo Sanchez Quilez vs Imanol Lopez Morillo",
     "Luca Castagnola vs Benjamin Pietri",
     "Yshai Oliel vs Leo Raquillet",
     "Miles Jones vs Menelaos Efstathiou",
-    "Vadym Ursu vs Lui Maxted",
-    "Matthew William Donald vs Daniel Siniakov",
     "Jacopo Bilardo vs Demetris Azoidis",
     "Jiri Cizek vs Lorenzo Angelini",
     "Alexander Vasilev vs Oleksii Krutykh",
@@ -178,7 +153,7 @@
   "spread_markets_found": 0,
   "parser_failures": [],
   "already_live_events": [],
-  "unique_event_pages": 33,
+  "unique_event_pages": 28,
   "unpriced_spread_markets": [],
   "executable_spread_markets": 0,
   "matches_parsed": 0,
