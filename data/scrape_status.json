@@ -1,18 +1,10 @@
 {
   "success": false,
-  "checked_at": "2026-12-04T16:37:03.192746+00:00",
+  "checked_at": "2026-12-04T17:45:00.610310+00:00",
   "match_date": "2026-12-04",
   "day_label": "Upcoming",
   "surface_lookup_errors": [],
   "surface_failures": [
-    {
-      "match": "Lucio Ratti vs Federico Agustin Gomez",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Franco Agamenone vs Valerio Aboian",
-      "error": "Event metadata identity mismatch"
-    },
     {
       "match": "Igor Marcondes vs Carlos Maria Zarate",
       "error": "Event metadata identity mismatch"
@@ -63,10 +55,8 @@
     }
   ],
   "surface_assignments": [],
-  "events_found": 14,
+  "events_found": 12,
   "events": [
-    "Lucio Ratti vs Federico Agustin Gomez",
-    "Franco Agamenone vs Valerio Aboian",
     "Igor Marcondes vs Carlos Maria Zarate",
     "Matias Soto vs Nicolas Kicker",
     "Felipe Meligeni Alves vs Nicolas Jarry",
@@ -83,7 +73,7 @@
   "spread_markets_found": 0,
   "parser_failures": [],
   "already_live_events": [],
-  "unique_event_pages": 14,
+  "unique_event_pages": 12,
   "unpriced_spread_markets": [],
   "executable_spread_markets": 0,
   "matches_parsed": 0,
