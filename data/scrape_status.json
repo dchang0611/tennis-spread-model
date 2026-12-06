@@ -1,28 +1,20 @@
 {
   "success": false,
-  "checked_at": "2026-12-06T16:46:51.419154+00:00",
+  "checked_at": "2026-12-06T17:41:35.654987+00:00",
   "match_date": "2026-12-06",
   "day_label": "Upcoming",
   "surface_lookup_errors": [],
   "surface_failures": [
     {
-      "match": "Joshua Sheehy vs Sebastian Grundtvig Jorgensen",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Victor Braga vs Eric Martins",
-      "error": "Event metadata identity mismatch"
-    },
-    {
       "match": "Luc Fomba vs William Rejchtman Vinciguerra",
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Manuel Mouilleron Salvo vs Lucas Trigo",
+      "match": "Federico Aguilar Cardozo vs Bruno Malacarne",
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Federico Aguilar Cardozo vs Bruno Malacarne",
+      "match": "Manuel Mouilleron Salvo vs Lucas Trigo",
       "error": "Event metadata identity mismatch"
     },
     {
@@ -38,11 +30,11 @@
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Nicolas Hollender vs Lorenzo Sverzut Corsini",
+      "match": "Tsz Fu Wong vs Fermin Tenti",
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Tsz Fu Wong vs Fermin Tenti",
+      "match": "Nicolas Hollender vs Lorenzo Sverzut Corsini",
       "error": "Event metadata identity mismatch"
     },
     {
@@ -162,7 +154,19 @@
       "error": "Event metadata identity mismatch"
     },
     {
+      "match": "Agustin Eduardo Cuellar Lorberg vs Lucas Andrade Da Silva",
+      "error": "Event metadata identity mismatch"
+    },
+    {
       "match": "Luciano Emanuel Ambrogi vs Alex Hernandez",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Juan Sebastian Osorio vs Samuel Heredia",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Juan Sebastian Gomez vs Alan Magadan",
       "error": "Event metadata identity mismatch"
     },
     {
@@ -230,6 +234,10 @@
       "error": "Event metadata identity mismatch"
     },
     {
+      "match": "Tomas Talajka vs Lui Maxted",
+      "error": "Event metadata identity mismatch"
+    },
+    {
       "match": "Peter Makk vs Tomas Lanik",
       "error": "Event metadata identity mismatch"
     },
@@ -263,18 +271,16 @@
     }
   ],
   "surface_assignments": [],
-  "events_found": 64,
+  "events_found": 66,
   "events": [
-    "Joshua Sheehy vs Sebastian Grundtvig Jorgensen",
-    "Victor Braga vs Eric Martins",
     "Luc Fomba vs William Rejchtman Vinciguerra",
-    "Manuel Mouilleron Salvo vs Lucas Trigo",
     "Federico Aguilar Cardozo vs Bruno Malacarne",
+    "Manuel Mouilleron Salvo vs Lucas Trigo",
     "Enzo Camargo Lima vs Felipe Argolo",
     "Henrique Ortenblad Nogueira vs Joao Victor Couto Loureiro",
     "Stefan Kozlov vs Valerio Aboian",
-    "Nicolas Hollender vs Lorenzo Sverzut Corsini",
     "Tsz Fu Wong vs Fermin Tenti",
+    "Nicolas Hollender vs Lorenzo Sverzut Corsini",
     "Julian Cundom vs Enrique Bogo",
     "Veerawit Kamput vs S D Prajwal Dev",
     "Corban Crowther vs Seong-Chan Hong",
@@ -304,7 +310,10 @@
     "Franco Agamenone vs Ryan Dickerson",
     "Radu David Turcanu vs Luis Carlos Alvarez",
     "Lorenzo Claverie vs Nicolas Jarry",
+    "Agustin Eduardo Cuellar Lorberg vs Lucas Andrade Da Silva",
     "Luciano Emanuel Ambrogi vs Alex Hernandez",
+    "Juan Sebastian Osorio vs Samuel Heredia",
+    "Juan Sebastian Gomez vs Alan Magadan",
     "Leonardo Rossi vs Lewie Lane",
     "Carl Emil Overbeck vs Anton Shepp",
     "Koki Matsuda vs Naoya Honda",
@@ -321,6 +330,7 @@
     "Kenta Miyoshi vs Federico Arnaboldi",
     "Jonas Forejtek vs Ivan Marrero Curbelo",
     "Gavin Young vs Dusan Obradovic",
+    "Tomas Talajka vs Lui Maxted",
     "Peter Makk vs Tomas Lanik",
     "Benito Sanchez Martinez vs Lukas Pokorny",
     "John Echeverria vs Sergi Perez Contri",
@@ -333,7 +343,7 @@
   "spread_markets_found": 0,
   "parser_failures": [],
   "already_live_events": [],
-  "unique_event_pages": 64,
+  "unique_event_pages": 66,
   "unpriced_spread_markets": [],
   "executable_spread_markets": 0,
   "matches_parsed": 0,
