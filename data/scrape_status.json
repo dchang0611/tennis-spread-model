@@ -1,14 +1,10 @@
 {
   "success": false,
-  "checked_at": "2026-12-07T21:18:49.917191+00:00",
+  "checked_at": "2026-12-07T22:31:37.490374+00:00",
   "match_date": "2026-12-07",
   "day_label": "Upcoming",
   "surface_lookup_errors": [],
   "surface_failures": [
-    {
-      "match": "Federico Coria vs Lorenzo Joaquin Rodriguez",
-      "error": "Event metadata identity mismatch"
-    },
     {
       "match": "Amit Vales vs Matthew Dellavedova",
       "error": "Event metadata identity mismatch"
@@ -198,7 +194,19 @@
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Boris Arias vs Keshav Chopra",
+      "match": "Agustin Eduardo Cuellar Lorberg vs Lucas Andrade Da Silva",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Brandon Perez vs Juan Pablo Ficovich",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Adhithya Ganesan vs Tomas Farjat",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Daniel de Jonge vs Oskar Brostrom Poulsen",
       "error": "Event metadata identity mismatch"
     },
     {
@@ -206,11 +214,11 @@
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Lorenzo Claverie vs Nicolas Jarry",
+      "match": "Stefan Horia Haita vs Victor Bini",
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Agustin Eduardo Cuellar Lorberg vs Lucas Andrade Da Silva",
+      "match": "August Holmgren vs Yanaki Milev",
       "error": "Event metadata identity mismatch"
     },
     {
@@ -222,15 +230,19 @@
       "error": "Event metadata identity mismatch"
     },
     {
+      "match": "Nicolas Hollender vs Gray Voelzke",
+      "error": "Event metadata identity mismatch"
+    },
+    {
       "match": "Juan Sebastian Gomez vs Alan Magadan",
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Daniel de Jonge vs Oskar Brostrom Poulsen",
+      "match": "Boris Arias vs Keshav Chopra",
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "August Holmgren vs Yanaki Milev",
+      "match": "Lorenzo Claverie vs Nicolas Jarry",
       "error": "Event metadata identity mismatch"
     },
     {
@@ -291,9 +303,8 @@
     }
   ],
   "surface_assignments": [],
-  "events_found": 71,
+  "events_found": 74,
   "events": [
-    "Federico Coria vs Lorenzo Joaquin Rodriguez",
     "Amit Vales vs Matthew Dellavedova",
     "Florent Bax vs Hiroki Moriya",
     "Seong-Chan Hong vs Jake Delaney",
@@ -341,15 +352,19 @@
     "Rocco Piatti vs Aziz Ouakaa",
     "Aidan McHugh vs Andrej Martin",
     "Florian Broska vs Daniel Jade",
-    "Boris Arias vs Keshav Chopra",
-    "Franco Agamenone vs Ryan Dickerson",
-    "Lorenzo Claverie vs Nicolas Jarry",
     "Agustin Eduardo Cuellar Lorberg vs Lucas Andrade Da Silva",
+    "Brandon Perez vs Juan Pablo Ficovich",
+    "Adhithya Ganesan vs Tomas Farjat",
+    "Daniel de Jonge vs Oskar Brostrom Poulsen",
+    "Franco Agamenone vs Ryan Dickerson",
+    "Stefan Horia Haita vs Victor Bini",
+    "August Holmgren vs Yanaki Milev",
     "Luciano Emanuel Ambrogi vs Alex Hernandez",
     "Murkel Dellien vs Valerio Aboian",
+    "Nicolas Hollender vs Gray Voelzke",
     "Juan Sebastian Gomez vs Alan Magadan",
-    "Daniel de Jonge vs Oskar Brostrom Poulsen",
-    "August Holmgren vs Yanaki Milev",
+    "Boris Arias vs Keshav Chopra",
+    "Lorenzo Claverie vs Nicolas Jarry",
     "Ognjen Milic vs Moerani Bouzige",
     "Olle Wallin vs Elmer Moller",
     "Oliver Okonkwo vs Georgii Kravchenko",
@@ -368,7 +383,7 @@
   "spread_markets_found": 0,
   "parser_failures": [],
   "already_live_events": [],
-  "unique_event_pages": 71,
+  "unique_event_pages": 74,
   "unpriced_spread_markets": [],
   "executable_spread_markets": 0,
   "matches_parsed": 0,
