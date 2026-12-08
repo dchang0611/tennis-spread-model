@@ -1,36 +1,16 @@
 {
   "success": false,
-  "checked_at": "2026-12-08T19:58:33.088383+00:00",
+  "checked_at": "2026-12-08T21:11:23.937395+00:00",
   "match_date": "2026-12-08",
   "day_label": "Upcoming",
   "surface_lookup_errors": [],
   "surface_failures": [
     {
-      "match": "Boris Arias vs Keshav Chopra",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Juan Sebastian Gomez vs Alan Magadan",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Bruno Fernandez vs Preston Brown",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Tomas Martinez vs Lorenzo Gagliardo",
+      "match": "Lorenzo Claverie vs Nicolas Jarry",
       "error": "Event metadata identity mismatch"
     },
     {
       "match": "Nicolas Kicker vs Carlos Eduardo Lino",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Thiago Cigarran vs Federico Agustin Gomez",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Lorenzo Claverie vs Nicolas Jarry",
       "error": "Event metadata identity mismatch"
     },
     {
@@ -134,11 +114,11 @@
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Matteo Covato vs Lucas Andrade Da Silva",
+      "match": "Olle Wallin vs Elmer Moller",
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Olle Wallin vs Elmer Moller",
+      "match": "Matteo Covato vs Lucas Andrade Da Silva",
       "error": "Event metadata identity mismatch"
     },
     {
@@ -183,15 +163,10 @@
     }
   ],
   "surface_assignments": [],
-  "events_found": 44,
+  "events_found": 39,
   "events": [
-    "Boris Arias vs Keshav Chopra",
-    "Juan Sebastian Gomez vs Alan Magadan",
-    "Bruno Fernandez vs Preston Brown",
-    "Tomas Martinez vs Lorenzo Gagliardo",
-    "Nicolas Kicker vs Carlos Eduardo Lino",
-    "Thiago Cigarran vs Federico Agustin Gomez",
     "Lorenzo Claverie vs Nicolas Jarry",
+    "Nicolas Kicker vs Carlos Eduardo Lino",
     "Pierre Delage vs Matthew Dellavedova",
     "Maximus Jones vs Seong-Chan Hong",
     "Florent Bax vs Yasutaka Uchiyama",
@@ -217,8 +192,8 @@
     "Santiago Rodriguez Taverna vs Federico Aguilar Cardozo",
     "Eduardo Ribeiro vs Lorenzo Joaquin Rodriguez",
     "Jan Kumstat vs Rei Sakamoto",
-    "Matteo Covato vs Lucas Andrade Da Silva",
     "Olle Wallin vs Elmer Moller",
+    "Matteo Covato vs Lucas Andrade Da Silva",
     "Darwin Blanch vs Federico Cina",
     "Joel Josef Schwaerzler vs Martin Landaluce",
     "Marat Sharipov vs Filip Peliwo",
@@ -233,7 +208,7 @@
   "spread_markets_found": 0,
   "parser_failures": [],
   "already_live_events": [],
-  "unique_event_pages": 44,
+  "unique_event_pages": 39,
   "unpriced_spread_markets": [],
   "executable_spread_markets": 0,
   "matches_parsed": 0,
