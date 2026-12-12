@@ -1,89 +1,149 @@
 {
   "success": false,
-  "checked_at": "2026-12-12T02:11:56.004071+00:00",
-  "match_date": "2026-12-11",
+  "checked_at": "2026-12-12T23:37:56.481418+00:00",
+  "match_date": "2026-12-12",
   "day_label": "Upcoming",
   "surface_lookup_errors": [],
   "surface_failures": [
     {
-      "match": "Casey Hoole vs Matthew Dellavedova",
+      "match": "Ryo Tabata vs Julien De Cuyper",
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Max Purcell vs Maximus Jones",
+      "match": "Penn Charusorn vs Pierre Delage",
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Milos Karol vs Ivan Ivanov",
+      "match": "Max Purcell vs Matthew Dellavedova",
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Roberto Carballes Baena vs Karim Bennani",
+      "match": "Aryan Lakshmanan vs Tai Leonard Sach",
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Pavel Lagutin vs Felix Balshaw",
+      "match": "Seong-Chan Hong vs Nitin Kumar Sinha",
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Lui Maxted vs Max Wiskandt",
+      "match": "Josip Simundza vs Christopher Papa",
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Johannus Monday vs Daniel Rincon",
+      "match": "Denis Klok vs Kunanan Pantaratorn",
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Buvaysar Gadamauri vs Arthur Cazaux",
+      "match": "Ali Habib vs Naoya Honda",
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Federico Agustin Gomez vs Gonzalo Villanueva",
+      "match": "Tri Srisen vs Filip Peliwo",
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Leonardo Storck Franca vs Oriol Roca-Batalla",
+      "match": "Jesse Delaney vs Yasutaka Uchiyama",
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Luis Carlos Alvarez vs Mateus De Carvalho Cardoso Alves",
+      "match": "S D Prajwal Dev vs Grigoriy Lomakin",
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Luciano Emanuel Ambrogi vs Lucas Andrade Da Silva",
+      "match": "Daniil Sarksian vs Volodymyr Iakubenko",
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Rei Sakamoto vs Martin Landaluce",
+      "match": "Lorenzo Rottoli vs Federico Iannaccone",
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Darwin Blanch vs Jan Kumstat",
+      "match": "Lui Maxted vs Milos Karol",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Alec Deckers vs William Mirarchi",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Roberto Carballes Baena vs Felix Balshaw",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Arthur Bouquier vs Theo Papamalamis",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Kai Wehnelt vs Jelle Sels",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Imanol Lopez Morillo vs Loann Massard",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Matteo Sciahbasi vs Leonardo Rossi",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Benjamin Pietri vs Andrea Colombo",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Aidan McHugh vs Oliver Bonding",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Johannus Monday vs Arthur Cazaux",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Gonzalo Villanueva vs Oriol Roca-Batalla",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Rocco Piatti vs Yanaki Milev",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Giulio Perego vs Cem Ilkel",
       "error": "Event metadata identity mismatch"
     }
   ],
   "surface_assignments": [],
-  "events_found": 14,
+  "events_found": 26,
   "events": [
-    "Casey Hoole vs Matthew Dellavedova",
-    "Max Purcell vs Maximus Jones",
-    "Milos Karol vs Ivan Ivanov",
-    "Roberto Carballes Baena vs Karim Bennani",
-    "Pavel Lagutin vs Felix Balshaw",
-    "Lui Maxted vs Max Wiskandt",
-    "Johannus Monday vs Daniel Rincon",
-    "Buvaysar Gadamauri vs Arthur Cazaux",
-    "Federico Agustin Gomez vs Gonzalo Villanueva",
-    "Leonardo Storck Franca vs Oriol Roca-Batalla",
-    "Luis Carlos Alvarez vs Mateus De Carvalho Cardoso Alves",
-    "Luciano Emanuel Ambrogi vs Lucas Andrade Da Silva",
-    "Rei Sakamoto vs Martin Landaluce",
-    "Darwin Blanch vs Jan Kumstat"
+    "Ryo Tabata vs Julien De Cuyper",
+    "Penn Charusorn vs Pierre Delage",
+    "Max Purcell vs Matthew Dellavedova",
+    "Aryan Lakshmanan vs Tai Leonard Sach",
+    "Seong-Chan Hong vs Nitin Kumar Sinha",
+    "Josip Simundza vs Christopher Papa",
+    "Denis Klok vs Kunanan Pantaratorn",
+    "Ali Habib vs Naoya Honda",
+    "Tri Srisen vs Filip Peliwo",
+    "Jesse Delaney vs Yasutaka Uchiyama",
+    "S D Prajwal Dev vs Grigoriy Lomakin",
+    "Daniil Sarksian vs Volodymyr Iakubenko",
+    "Lorenzo Rottoli vs Federico Iannaccone",
+    "Lui Maxted vs Milos Karol",
+    "Alec Deckers vs William Mirarchi",
+    "Roberto Carballes Baena vs Felix Balshaw",
+    "Arthur Bouquier vs Theo Papamalamis",
+    "Kai Wehnelt vs Jelle Sels",
+    "Imanol Lopez Morillo vs Loann Massard",
+    "Matteo Sciahbasi vs Leonardo Rossi",
+    "Benjamin Pietri vs Andrea Colombo",
+    "Aidan McHugh vs Oliver Bonding",
+    "Johannus Monday vs Arthur Cazaux",
+    "Gonzalo Villanueva vs Oriol Roca-Batalla",
+    "Rocco Piatti vs Yanaki Milev",
+    "Giulio Perego vs Cem Ilkel"
   ],
   "spread_markets_found": 0,
   "parser_failures": [],
   "already_live_events": [],
-  "unique_event_pages": 14,
+  "unique_event_pages": 26,
   "unpriced_spread_markets": [],
   "executable_spread_markets": 0,
   "matches_parsed": 0,
