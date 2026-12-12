@@ -1,6 +1,6 @@
 {
   "success": false,
-  "checked_at": "2026-12-12T01:04:51.489681+00:00",
+  "checked_at": "2026-12-12T02:11:56.004071+00:00",
   "match_date": "2026-12-11",
   "day_label": "Upcoming",
   "surface_lookup_errors": [],
@@ -56,10 +56,14 @@
     {
       "match": "Rei Sakamoto vs Martin Landaluce",
       "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Darwin Blanch vs Jan Kumstat",
+      "error": "Event metadata identity mismatch"
     }
   ],
   "surface_assignments": [],
-  "events_found": 13,
+  "events_found": 14,
   "events": [
     "Casey Hoole vs Matthew Dellavedova",
     "Max Purcell vs Maximus Jones",
@@ -73,12 +77,13 @@
     "Leonardo Storck Franca vs Oriol Roca-Batalla",
     "Luis Carlos Alvarez vs Mateus De Carvalho Cardoso Alves",
     "Luciano Emanuel Ambrogi vs Lucas Andrade Da Silva",
-    "Rei Sakamoto vs Martin Landaluce"
+    "Rei Sakamoto vs Martin Landaluce",
+    "Darwin Blanch vs Jan Kumstat"
   ],
   "spread_markets_found": 0,
   "parser_failures": [],
   "already_live_events": [],
-  "unique_event_pages": 13,
+  "unique_event_pages": 14,
   "unpriced_spread_markets": [],
   "executable_spread_markets": 0,
   "matches_parsed": 0,
