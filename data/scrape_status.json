@@ -1,159 +1,84 @@
 {
   "success": false,
-  "checked_at": "2026-12-11T02:22:32.388173+00:00",
-  "match_date": "2026-12-10",
+  "checked_at": "2026-12-12T01:04:51.489681+00:00",
+  "match_date": "2026-12-11",
   "day_label": "Upcoming",
   "surface_lookup_errors": [],
   "surface_failures": [
     {
-      "match": "Ognjen Milic vs Matthew Dellavedova",
+      "match": "Casey Hoole vs Matthew Dellavedova",
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Jie Cui vs Casey Hoole",
+      "match": "Max Purcell vs Maximus Jones",
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Yasutaka Uchiyama vs Maximus Jones",
+      "match": "Milos Karol vs Ivan Ivanov",
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Filip Peliwo vs Max Purcell",
+      "match": "Roberto Carballes Baena vs Karim Bennani",
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Tiago Pereira vs Felix Balshaw",
+      "match": "Pavel Lagutin vs Felix Balshaw",
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Oskari Paldanius vs Milos Karol",
+      "match": "Lui Maxted vs Max Wiskandt",
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Petr Brunclik vs Ivan Ivanov",
+      "match": "Johannus Monday vs Daniel Rincon",
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Roberto Carballes Baena vs Aziz Ouakaa",
+      "match": "Buvaysar Gadamauri vs Arthur Cazaux",
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Pavel Lagutin vs Sergi Perez Contri",
+      "match": "Federico Agustin Gomez vs Gonzalo Villanueva",
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Gilles Arnaud Bailly vs Karim Bennani",
+      "match": "Leonardo Storck Franca vs Oriol Roca-Batalla",
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Lukas Pokorny vs Lui Maxted",
+      "match": "Luis Carlos Alvarez vs Mateus De Carvalho Cardoso Alves",
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Aidan McHugh vs Max Wiskandt",
+      "match": "Luciano Emanuel Ambrogi vs Lucas Andrade Da Silva",
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Daniel Rincon vs Georgii Kravchenko",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Johannus Monday vs Kenta Miyoshi",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Pierluigi Basile vs Jan Kumstat",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Daniel de Jonge vs Buvaysar Gadamauri",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Gonzalo Villanueva vs Santiago Rodriguez Taverna",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Javier Barranco Cosano vs Federico Agustin Gomez",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Moise Kouame vs Rei Sakamoto",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Franco Agamenone vs Luis Carlos Alvarez",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Arthur Cazaux vs Elmer Moller",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Luciano Emanuel Ambrogi vs Felipe de Dios",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Alvaro Guillen Meza vs Oriol Roca-Batalla",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Lucas Andrade Da Silva vs Juan Pablo Ficovich",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Mateus De Carvalho Cardoso Alves vs Valerio Aboian",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Federico Cina vs Martin Landaluce",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Lorenzo Joaquin Rodriguez vs Leonardo Storck Franca",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Joel Josef Schwaerzler vs Darwin Blanch",
+      "match": "Rei Sakamoto vs Martin Landaluce",
       "error": "Event metadata identity mismatch"
     }
   ],
   "surface_assignments": [],
-  "events_found": 28,
+  "events_found": 13,
   "events": [
-    "Ognjen Milic vs Matthew Dellavedova",
-    "Jie Cui vs Casey Hoole",
-    "Yasutaka Uchiyama vs Maximus Jones",
-    "Filip Peliwo vs Max Purcell",
-    "Tiago Pereira vs Felix Balshaw",
-    "Oskari Paldanius vs Milos Karol",
-    "Petr Brunclik vs Ivan Ivanov",
-    "Roberto Carballes Baena vs Aziz Ouakaa",
-    "Pavel Lagutin vs Sergi Perez Contri",
-    "Gilles Arnaud Bailly vs Karim Bennani",
-    "Lukas Pokorny vs Lui Maxted",
-    "Aidan McHugh vs Max Wiskandt",
-    "Daniel Rincon vs Georgii Kravchenko",
-    "Johannus Monday vs Kenta Miyoshi",
-    "Pierluigi Basile vs Jan Kumstat",
-    "Daniel de Jonge vs Buvaysar Gadamauri",
-    "Gonzalo Villanueva vs Santiago Rodriguez Taverna",
-    "Javier Barranco Cosano vs Federico Agustin Gomez",
-    "Moise Kouame vs Rei Sakamoto",
-    "Franco Agamenone vs Luis Carlos Alvarez",
-    "Arthur Cazaux vs Elmer Moller",
-    "Luciano Emanuel Ambrogi vs Felipe de Dios",
-    "Alvaro Guillen Meza vs Oriol Roca-Batalla",
-    "Lucas Andrade Da Silva vs Juan Pablo Ficovich",
-    "Mateus De Carvalho Cardoso Alves vs Valerio Aboian",
-    "Federico Cina vs Martin Landaluce",
-    "Lorenzo Joaquin Rodriguez vs Leonardo Storck Franca",
-    "Joel Josef Schwaerzler vs Darwin Blanch"
+    "Casey Hoole vs Matthew Dellavedova",
+    "Max Purcell vs Maximus Jones",
+    "Milos Karol vs Ivan Ivanov",
+    "Roberto Carballes Baena vs Karim Bennani",
+    "Pavel Lagutin vs Felix Balshaw",
+    "Lui Maxted vs Max Wiskandt",
+    "Johannus Monday vs Daniel Rincon",
+    "Buvaysar Gadamauri vs Arthur Cazaux",
+    "Federico Agustin Gomez vs Gonzalo Villanueva",
+    "Leonardo Storck Franca vs Oriol Roca-Batalla",
+    "Luis Carlos Alvarez vs Mateus De Carvalho Cardoso Alves",
+    "Luciano Emanuel Ambrogi vs Lucas Andrade Da Silva",
+    "Rei Sakamoto vs Martin Landaluce"
   ],
   "spread_markets_found": 0,
   "parser_failures": [],
   "already_live_events": [],
-  "unique_event_pages": 28,
+  "unique_event_pages": 13,
   "unpriced_spread_markets": [],
   "executable_spread_markets": 0,
   "matches_parsed": 0,
