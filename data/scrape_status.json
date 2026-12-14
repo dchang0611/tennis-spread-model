@@ -1,6 +1,6 @@
 {
   "success": false,
-  "checked_at": "2026-12-13T23:26:27.420061+00:00",
+  "checked_at": "2026-12-14T00:35:09.593149+00:00",
   "match_date": "2026-12-13",
   "day_label": "Upcoming",
   "surface_lookup_errors": [],
@@ -31,6 +31,10 @@
     },
     {
       "match": "Amit Vales vs James Kent Trotter",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Marat Sharipov vs Markus Malaszszak",
       "error": "Event metadata identity mismatch"
     },
     {
@@ -82,6 +86,10 @@
       "error": "Event metadata identity mismatch"
     },
     {
+      "match": "Tsz Fu Wong vs Joao Goncalves",
+      "error": "Event metadata identity mismatch"
+    },
+    {
       "match": "Bruno Malacarne vs Enzo Camargo Lima",
       "error": "Event metadata identity mismatch"
     },
@@ -91,6 +99,10 @@
     },
     {
       "match": "Brandon Perez vs Felipe de Dios",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Nicolas Hollender vs Valentin Basel",
       "error": "Event metadata identity mismatch"
     },
     {
@@ -106,6 +118,10 @@
       "error": "Event metadata identity mismatch"
     },
     {
+      "match": "Manuel Mouilleron Salvo vs Victor Bini",
+      "error": "Event metadata identity mismatch"
+    },
+    {
       "match": "Fermin Tenti vs Vladyslav Orlov",
       "error": "Event metadata identity mismatch"
     },
@@ -114,11 +130,27 @@
       "error": "Event metadata identity mismatch"
     },
     {
+      "match": "Santiago Lora vs Stefan Cooper",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Preston Brown vs Samuel Heredia",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Juan Sebastian Gomez vs Juan Pablo Ficovich",
+      "error": "Event metadata identity mismatch"
+    },
+    {
       "match": "Lorenzo Joaquin Rodriguez vs Joaquin Aguilar Cardozo",
       "error": "Event metadata identity mismatch"
     },
     {
       "match": "Tomas Farjat vs Bruno Fernandez",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Agustin Eduardo Cuellar Lorberg vs Andrey Chepelev",
       "error": "Event metadata identity mismatch"
     },
     {
@@ -143,6 +175,10 @@
     },
     {
       "match": "Pawit Sornlaksup vs Mitsuki Wei Kang Leong",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Moerani Bouzige vs Ognjen Milic",
       "error": "Event metadata identity mismatch"
     },
     {
@@ -207,7 +243,7 @@
     }
   ],
   "surface_assignments": [],
-  "events_found": 50,
+  "events_found": 59,
   "events": [
     "Julien De Cuyper vs Pierre Delage",
     "Seong-Chan Hong vs Tai Leonard Sach",
@@ -216,6 +252,7 @@
     "Kunanan Pantaratorn vs Jesse Delaney",
     "Thijs Boogaard vs Florent Bax",
     "Amit Vales vs James Kent Trotter",
+    "Marat Sharipov vs Markus Malaszszak",
     "Robert Strombachs vs Karan Singh",
     "Martin Borisiouk vs Federico Iannaccone",
     "Alec Deckers vs Robin Catry",
@@ -228,22 +265,30 @@
     "Giorgio Tabacco vs Leonid Sheyngezikht",
     "Fausto Tabacco vs Svyatoslav Gulin",
     "Enrique Bogo vs Tomas Martinez",
+    "Tsz Fu Wong vs Joao Goncalves",
     "Bruno Malacarne vs Enzo Camargo Lima",
     "Lorenzo Sverzut Corsini vs Sergio Luis Hernandez Ramirez",
     "Brandon Perez vs Felipe de Dios",
+    "Nicolas Hollender vs Valentin Basel",
     "Vitor Costa Goncalves vs Francisco Fontes D Amorim",
     "Ignacio Carou vs Gabriel Schenekenberg",
     "Mateus Goncalves Dos Santos vs Lawrence Bataljin",
+    "Manuel Mouilleron Salvo vs Victor Bini",
     "Fermin Tenti vs Vladyslav Orlov",
     "Nicolas Kicker vs Victor Hugo Remondy Pagotto",
+    "Santiago Lora vs Stefan Cooper",
+    "Preston Brown vs Samuel Heredia",
+    "Juan Sebastian Gomez vs Juan Pablo Ficovich",
     "Lorenzo Joaquin Rodriguez vs Joaquin Aguilar Cardozo",
     "Tomas Farjat vs Bruno Fernandez",
+    "Agustin Eduardo Cuellar Lorberg vs Andrey Chepelev",
     "Rafael Tosetto vs Pedro Boscardin Dias",
     "Maximus Jones vs Hiroki Moriya",
     "Matthew Dellavedova vs Yaroslav Demin",
     "Kasidit Samrej vs Jie Cui",
     "Oleg Prihodko vs Max Purcell",
     "Pawit Sornlaksup vs Mitsuki Wei Kang Leong",
+    "Moerani Bouzige vs Ognjen Milic",
     "Antoine Ghibaudo vs Vadym Ursu",
     "Daniel Rincon vs Oleksii Krutykh",
     "Buvaysar Gadamauri vs Ivan Marrero Curbelo",
@@ -263,7 +308,7 @@
   "spread_markets_found": 0,
   "parser_failures": [],
   "already_live_events": [],
-  "unique_event_pages": 50,
+  "unique_event_pages": 59,
   "unpriced_spread_markets": [],
   "executable_spread_markets": 0,
   "matches_parsed": 0,
