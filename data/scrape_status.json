@@ -1,16 +1,12 @@
 {
   "success": false,
-  "checked_at": "2026-12-15T04:22:12.694860+00:00",
+  "checked_at": "2026-12-15T06:11:44.542724+00:00",
   "match_date": "2026-12-14",
   "day_label": "Upcoming",
   "surface_lookup_errors": [],
   "surface_failures": [
     {
-      "match": "Oleg Prihodko vs Max Purcell",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Pawit Sornlaksup vs Mitsuki Wei Kang Leong",
+      "match": "Kasidit Samrej vs Jie Cui",
       "error": "Event metadata identity mismatch"
     },
     {
@@ -18,15 +14,7 @@
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Kasidit Samrej vs Jie Cui",
-      "error": "Event metadata identity mismatch"
-    },
-    {
       "match": "Moerani Bouzige vs Ognjen Milic",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Josip Simundza vs Billy Harris",
       "error": "Event metadata identity mismatch"
     },
     {
@@ -35,6 +23,10 @@
     },
     {
       "match": "Loann Massard vs Georgii Kravchenko",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Josip Simundza vs Billy Harris",
       "error": "Event metadata identity mismatch"
     },
     {
@@ -195,16 +187,14 @@
     }
   ],
   "surface_assignments": [],
-  "events_found": 47,
+  "events_found": 45,
   "events": [
-    "Oleg Prihodko vs Max Purcell",
-    "Pawit Sornlaksup vs Mitsuki Wei Kang Leong",
-    "Jesse Delaney vs Hayato Matsuoka",
     "Kasidit Samrej vs Jie Cui",
+    "Jesse Delaney vs Hayato Matsuoka",
     "Moerani Bouzige vs Ognjen Milic",
-    "Josip Simundza vs Billy Harris",
     "Buvaysar Gadamauri vs Ivan Marrero Curbelo",
     "Loann Massard vs Georgii Kravchenko",
+    "Josip Simundza vs Billy Harris",
     "Giulio Perego vs Peter Makk",
     "Gabriel Debru vs Yanaki Milev",
     "Daniel Rincon vs Oleksii Krutykh",
@@ -248,7 +238,7 @@
   "spread_markets_found": 0,
   "parser_failures": [],
   "already_live_events": [],
-  "unique_event_pages": 47,
+  "unique_event_pages": 45,
   "unpriced_spread_markets": [],
   "executable_spread_markets": 0,
   "matches_parsed": 0,
