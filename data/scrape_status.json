@@ -1,22 +1,10 @@
 {
   "success": false,
-  "checked_at": "2026-12-16T03:24:25.617527+00:00",
+  "checked_at": "2026-12-16T04:08:35.547645+00:00",
   "match_date": "2026-12-15",
   "day_label": "Upcoming",
   "surface_lookup_errors": [],
   "surface_failures": [
-    {
-      "match": "Marat Sharipov vs Seong-Chan Hong",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Yaroslav Demin vs James Kent Trotter",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Luca Castelnuovo vs Thijs Boogaard",
-      "error": "Event metadata identity mismatch"
-    },
     {
       "match": "Andrea Colombo vs Juan Cruz Martin Manzano",
       "error": "Event metadata identity mismatch"
@@ -131,11 +119,8 @@
     }
   ],
   "surface_assignments": [],
-  "events_found": 31,
+  "events_found": 28,
   "events": [
-    "Marat Sharipov vs Seong-Chan Hong",
-    "Yaroslav Demin vs James Kent Trotter",
-    "Luca Castelnuovo vs Thijs Boogaard",
     "Andrea Colombo vs Juan Cruz Martin Manzano",
     "Antoine Ghibaudo vs Leonardo Rossi",
     "Kenta Miyoshi vs Stefano Travaglia",
@@ -168,7 +153,7 @@
   "spread_markets_found": 0,
   "parser_failures": [],
   "already_live_events": [],
-  "unique_event_pages": 31,
+  "unique_event_pages": 28,
   "unpriced_spread_markets": [],
   "executable_spread_markets": 0,
   "matches_parsed": 0,
