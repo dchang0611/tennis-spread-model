@@ -1,6 +1,6 @@
 {
   "complete": true,
-  "checked_at": "2026-12-16T04:08:26.954672+00:00",
+  "checked_at": "2026-12-16T18:36:42.582317+00:00",
   "excluded_from_followup": [
     {
       "date": "2026-09-30",
@@ -28,7 +28,7 @@
     },
     "tennis_explorer": {
       "ok": true,
-      "matches": 405
+      "matches": 0
     }
   },
   "unsettled_prior_bets": []

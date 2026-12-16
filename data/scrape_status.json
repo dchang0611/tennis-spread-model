@@ -1,82 +1,10 @@
 {
   "success": false,
-  "checked_at": "2026-12-16T04:08:35.547645+00:00",
-  "match_date": "2026-12-15",
+  "checked_at": "2026-12-16T18:36:53.119099+00:00",
+  "match_date": "2026-12-16",
   "day_label": "Upcoming",
   "surface_lookup_errors": [],
   "surface_failures": [
-    {
-      "match": "Andrea Colombo vs Juan Cruz Martin Manzano",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Antoine Ghibaudo vs Leonardo Rossi",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Kenta Miyoshi vs Stefano Travaglia",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Matisse Bobichon vs Gabriel Debru",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Buvaysar Gadamauri vs Benjamin Willwerth",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Peter Makk vs Svyatoslav Gulin",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Giorgio Tabacco vs Loann Massard",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Nicolas Zanellato vs Gonzalo Villanueva",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Tsz Fu Wong vs Thiago Cigarran",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Francisco Fontes D Amorim vs Henrique Ortenblad Nogueira",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Pedro Henrique Chabalgoity vs Mateus Goncalves Dos Santos",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Franco Ribero vs Tomas Martinez",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Santiago De la Fuente vs Joao Vitor Goncalves Ceolin",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Bruno Fernandez vs Andrey Chepelev",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Lorenzo Claverie vs Juan Pablo Ficovich",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Luciano Emanuel Ambrogi vs Lucas Andrade Da Silva",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Nicolas Oliveira vs Oriol Roca-Batalla",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Luis Carlos Alvarez vs Preston Brown",
-      "error": "Event metadata identity mismatch"
-    },
     {
       "match": "Eduardo Ribeiro vs Bruno Malacarne",
       "error": "Event metadata identity mismatch"
@@ -102,6 +30,18 @@
       "error": "Event metadata identity mismatch"
     },
     {
+      "match": "Daniel Rincon vs Leonardo Rossi",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Alec Deckers vs Juan Cruz Martin Manzano",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Oliver Bonding vs Stefano Travaglia",
+      "error": "Event metadata identity mismatch"
+    },
+    {
       "match": "Alvaro Guillen Meza vs Lorenzo Joaquin Rodriguez",
       "error": "Event metadata identity mismatch"
     },
@@ -116,44 +56,59 @@
     {
       "match": "Gabriel Schenekenberg vs Pedro Boscardin Dias",
       "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Juan Sebastian Osorio vs Alex Hernandez",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Mateus De Carvalho Cardoso Alves vs Brandon Perez",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Sergio Luis Hernandez Ramirez vs Valerio Aboian",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Alan Magadan vs Adhithya Ganesan",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "James Kent Trotter vs Robert Strombachs",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Marat Sharipov vs Luca Castelnuovo",
+      "error": "Event metadata identity mismatch"
     }
   ],
   "surface_assignments": [],
-  "events_found": 28,
+  "events_found": 19,
   "events": [
-    "Andrea Colombo vs Juan Cruz Martin Manzano",
-    "Antoine Ghibaudo vs Leonardo Rossi",
-    "Kenta Miyoshi vs Stefano Travaglia",
-    "Matisse Bobichon vs Gabriel Debru",
-    "Buvaysar Gadamauri vs Benjamin Willwerth",
-    "Peter Makk vs Svyatoslav Gulin",
-    "Giorgio Tabacco vs Loann Massard",
-    "Nicolas Zanellato vs Gonzalo Villanueva",
-    "Tsz Fu Wong vs Thiago Cigarran",
-    "Francisco Fontes D Amorim vs Henrique Ortenblad Nogueira",
-    "Pedro Henrique Chabalgoity vs Mateus Goncalves Dos Santos",
-    "Franco Ribero vs Tomas Martinez",
-    "Santiago De la Fuente vs Joao Vitor Goncalves Ceolin",
-    "Bruno Fernandez vs Andrey Chepelev",
-    "Lorenzo Claverie vs Juan Pablo Ficovich",
-    "Luciano Emanuel Ambrogi vs Lucas Andrade Da Silva",
-    "Nicolas Oliveira vs Oriol Roca-Batalla",
-    "Luis Carlos Alvarez vs Preston Brown",
     "Eduardo Ribeiro vs Bruno Malacarne",
     "S D Prajwal Dev vs Hiroki Moriya",
     "Max Purcell vs Hayato Matsuoka",
     "Ognjen Milic vs Billy Harris",
     "Jie Cui vs Pawit Sornlaksup",
     "Alejo Sanchez Quilez vs Federico Iannaccone",
+    "Daniel Rincon vs Leonardo Rossi",
+    "Alec Deckers vs Juan Cruz Martin Manzano",
+    "Oliver Bonding vs Stefano Travaglia",
     "Alvaro Guillen Meza vs Lorenzo Joaquin Rodriguez",
     "Federico Aguilar Cardozo vs Santiago Rodriguez Taverna",
     "Nicolas Kicker vs Vladyslav Orlov",
-    "Gabriel Schenekenberg vs Pedro Boscardin Dias"
+    "Gabriel Schenekenberg vs Pedro Boscardin Dias",
+    "Juan Sebastian Osorio vs Alex Hernandez",
+    "Mateus De Carvalho Cardoso Alves vs Brandon Perez",
+    "Sergio Luis Hernandez Ramirez vs Valerio Aboian",
+    "Alan Magadan vs Adhithya Ganesan",
+    "James Kent Trotter vs Robert Strombachs",
+    "Marat Sharipov vs Luca Castelnuovo"
   ],
   "spread_markets_found": 0,
   "parser_failures": [],
   "already_live_events": [],
-  "unique_event_pages": 28,
+  "unique_event_pages": 19,
   "unpriced_spread_markets": [],
   "executable_spread_markets": 0,
   "matches_parsed": 0,
