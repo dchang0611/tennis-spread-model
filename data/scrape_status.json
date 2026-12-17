@@ -1,72 +1,20 @@
 {
   "success": false,
-  "checked_at": "2026-12-16T19:19:05.738575+00:00",
-  "match_date": "2026-12-16",
+  "checked_at": "2026-12-17T14:50:07.653103+00:00",
+  "match_date": "2026-12-17",
   "day_label": "Upcoming",
   "surface_lookup_errors": [],
   "surface_failures": [
-    {
-      "match": "Eduardo Ribeiro vs Bruno Malacarne",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "S D Prajwal Dev vs Hiroki Moriya",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Max Purcell vs Hayato Matsuoka",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Ognjen Milic vs Billy Harris",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Jie Cui vs Pawit Sornlaksup",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Alejo Sanchez Quilez vs Federico Iannaccone",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Daniel Rincon vs Leonardo Rossi",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Alec Deckers vs Juan Cruz Martin Manzano",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Oliver Bonding vs Stefano Travaglia",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Alvaro Guillen Meza vs Lorenzo Joaquin Rodriguez",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Federico Aguilar Cardozo vs Santiago Rodriguez Taverna",
-      "error": "Event metadata identity mismatch"
-    },
     {
       "match": "Nicolas Kicker vs Vladyslav Orlov",
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Gabriel Schenekenberg vs Pedro Boscardin Dias",
+      "match": "Pedro Henrique Chabalgoity vs Oriol Roca-Batalla",
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Thiago Cigarran vs Francisco Fontes D Amorim",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Santiago De la Fuente vs Gonzalo Villanueva",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Juan Sebastian Osorio vs Alex Hernandez",
+      "match": "Eduardo Ribeiro vs Franco Ribero",
       "error": "Event metadata identity mismatch"
     },
     {
@@ -78,7 +26,19 @@
       "error": "Event metadata identity mismatch"
     },
     {
+      "match": "Alvaro Guillen Meza vs Lorenzo Joaquin Rodriguez",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Juan Sebastian Osorio vs Alex Hernandez",
+      "error": "Event metadata identity mismatch"
+    },
+    {
       "match": "Alan Magadan vs Adhithya Ganesan",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Gabriel Schenekenberg vs Pedro Boscardin Dias",
       "error": "Event metadata identity mismatch"
     },
     {
@@ -86,44 +46,64 @@
       "error": "Event metadata identity mismatch"
     },
     {
+      "match": "Hiroki Moriya vs Hayato Matsuoka",
+      "error": "Event metadata identity mismatch"
+    },
+    {
       "match": "Marat Sharipov vs Luca Castelnuovo",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Jie Cui vs Ognjen Milic",
       "error": "Event metadata identity mismatch"
     },
     {
       "match": "Buvaysar Gadamauri vs Svyatoslav Gulin",
       "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Daniel Rincon vs Giorgio Tabacco",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Alec Deckers vs Gabriel Debru",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Luciano Emanuel Ambrogi vs Bruno Fernandez",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Luis Carlos Alvarez vs Juan Pablo Ficovich",
+      "error": "Event metadata identity mismatch"
     }
   ],
   "surface_assignments": [],
-  "events_found": 22,
+  "events_found": 18,
   "events": [
-    "Eduardo Ribeiro vs Bruno Malacarne",
-    "S D Prajwal Dev vs Hiroki Moriya",
-    "Max Purcell vs Hayato Matsuoka",
-    "Ognjen Milic vs Billy Harris",
-    "Jie Cui vs Pawit Sornlaksup",
-    "Alejo Sanchez Quilez vs Federico Iannaccone",
-    "Daniel Rincon vs Leonardo Rossi",
-    "Alec Deckers vs Juan Cruz Martin Manzano",
-    "Oliver Bonding vs Stefano Travaglia",
-    "Alvaro Guillen Meza vs Lorenzo Joaquin Rodriguez",
-    "Federico Aguilar Cardozo vs Santiago Rodriguez Taverna",
     "Nicolas Kicker vs Vladyslav Orlov",
-    "Gabriel Schenekenberg vs Pedro Boscardin Dias",
-    "Thiago Cigarran vs Francisco Fontes D Amorim",
-    "Santiago De la Fuente vs Gonzalo Villanueva",
-    "Juan Sebastian Osorio vs Alex Hernandez",
+    "Pedro Henrique Chabalgoity vs Oriol Roca-Batalla",
+    "Eduardo Ribeiro vs Franco Ribero",
     "Mateus De Carvalho Cardoso Alves vs Brandon Perez",
     "Sergio Luis Hernandez Ramirez vs Valerio Aboian",
+    "Alvaro Guillen Meza vs Lorenzo Joaquin Rodriguez",
+    "Juan Sebastian Osorio vs Alex Hernandez",
     "Alan Magadan vs Adhithya Ganesan",
+    "Gabriel Schenekenberg vs Pedro Boscardin Dias",
     "James Kent Trotter vs Robert Strombachs",
+    "Hiroki Moriya vs Hayato Matsuoka",
     "Marat Sharipov vs Luca Castelnuovo",
-    "Buvaysar Gadamauri vs Svyatoslav Gulin"
+    "Jie Cui vs Ognjen Milic",
+    "Buvaysar Gadamauri vs Svyatoslav Gulin",
+    "Daniel Rincon vs Giorgio Tabacco",
+    "Alec Deckers vs Gabriel Debru",
+    "Luciano Emanuel Ambrogi vs Bruno Fernandez",
+    "Luis Carlos Alvarez vs Juan Pablo Ficovich"
   ],
   "spread_markets_found": 0,
   "parser_failures": [],
   "already_live_events": [],
-  "unique_event_pages": 22,
+  "unique_event_pages": 18,
   "unpriced_spread_markets": [],
   "executable_spread_markets": 0,
   "matches_parsed": 0,
