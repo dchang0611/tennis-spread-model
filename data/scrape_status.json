@@ -1,20 +1,12 @@
 {
   "success": false,
-  "checked_at": "2026-12-17T14:50:07.653103+00:00",
+  "checked_at": "2026-12-17T15:39:09.270854+00:00",
   "match_date": "2026-12-17",
   "day_label": "Upcoming",
   "surface_lookup_errors": [],
   "surface_failures": [
     {
-      "match": "Nicolas Kicker vs Vladyslav Orlov",
-      "error": "Event metadata identity mismatch"
-    },
-    {
       "match": "Pedro Henrique Chabalgoity vs Oriol Roca-Batalla",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Eduardo Ribeiro vs Franco Ribero",
       "error": "Event metadata identity mismatch"
     },
     {
@@ -58,15 +50,15 @@
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Buvaysar Gadamauri vs Svyatoslav Gulin",
-      "error": "Event metadata identity mismatch"
-    },
-    {
       "match": "Daniel Rincon vs Giorgio Tabacco",
       "error": "Event metadata identity mismatch"
     },
     {
       "match": "Alec Deckers vs Gabriel Debru",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Buvaysar Gadamauri vs Svyatoslav Gulin",
       "error": "Event metadata identity mismatch"
     },
     {
@@ -79,11 +71,9 @@
     }
   ],
   "surface_assignments": [],
-  "events_found": 18,
+  "events_found": 16,
   "events": [
-    "Nicolas Kicker vs Vladyslav Orlov",
     "Pedro Henrique Chabalgoity vs Oriol Roca-Batalla",
-    "Eduardo Ribeiro vs Franco Ribero",
     "Mateus De Carvalho Cardoso Alves vs Brandon Perez",
     "Sergio Luis Hernandez Ramirez vs Valerio Aboian",
     "Alvaro Guillen Meza vs Lorenzo Joaquin Rodriguez",
@@ -94,16 +84,16 @@
     "Hiroki Moriya vs Hayato Matsuoka",
     "Marat Sharipov vs Luca Castelnuovo",
     "Jie Cui vs Ognjen Milic",
-    "Buvaysar Gadamauri vs Svyatoslav Gulin",
     "Daniel Rincon vs Giorgio Tabacco",
     "Alec Deckers vs Gabriel Debru",
+    "Buvaysar Gadamauri vs Svyatoslav Gulin",
     "Luciano Emanuel Ambrogi vs Bruno Fernandez",
     "Luis Carlos Alvarez vs Juan Pablo Ficovich"
   ],
   "spread_markets_found": 0,
   "parser_failures": [],
   "already_live_events": [],
-  "unique_event_pages": 18,
+  "unique_event_pages": 16,
   "unpriced_spread_markets": [],
   "executable_spread_markets": 0,
   "matches_parsed": 0,
