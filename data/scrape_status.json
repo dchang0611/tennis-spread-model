@@ -1,14 +1,10 @@
 {
   "success": false,
-  "checked_at": "2026-12-18T14:38:24.206262+00:00",
+  "checked_at": "2026-12-18T15:38:03.307819+00:00",
   "match_date": "2026-12-18",
   "day_label": "Upcoming",
   "surface_lookup_errors": [],
   "surface_failures": [
-    {
-      "match": "Nicolas Kicker vs Pedro Boscardin Dias",
-      "error": "Event metadata identity mismatch"
-    },
     {
       "match": "Luciano Emanuel Ambrogi vs Bruno Fernandez",
       "error": "Event metadata identity mismatch"
@@ -44,12 +40,15 @@
     {
       "match": "Gabriel Debru vs Giorgio Tabacco",
       "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Svyatoslav Gulin vs Stefano Travaglia",
+      "error": "Event metadata identity mismatch"
     }
   ],
   "surface_assignments": [],
   "events_found": 10,
   "events": [
-    "Nicolas Kicker vs Pedro Boscardin Dias",
     "Luciano Emanuel Ambrogi vs Bruno Fernandez",
     "Santiago Rodriguez Taverna vs Alvaro Guillen Meza",
     "Alan Magadan vs Alex Hernandez",
@@ -58,7 +57,8 @@
     "Luis Carlos Alvarez vs Juan Pablo Ficovich",
     "Hiroki Moriya vs Ognjen Milic",
     "James Kent Trotter vs Marat Sharipov",
-    "Gabriel Debru vs Giorgio Tabacco"
+    "Gabriel Debru vs Giorgio Tabacco",
+    "Svyatoslav Gulin vs Stefano Travaglia"
   ],
   "spread_markets_found": 0,
   "parser_failures": [],
