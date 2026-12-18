@@ -1,8 +1,8 @@
 {
   "success": false,
-  "checked_at": "2026-12-17T15:41:41.330349+00:00",
+  "checked_at": "2026-12-18T14:40:02.376880+00:00",
   "mode": "paper",
   "model_version": "3.0.0-elo-paper",
   "excluded": [],
-  "error": "Match feed ends 2026-11-22; lag 25 calendar days exceeds source freshness limit"
+  "error": "Match feed ends 2026-11-22; lag 26 calendar days exceeds source freshness limit"
 }
