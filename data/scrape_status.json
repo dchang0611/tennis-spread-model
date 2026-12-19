@@ -1,69 +1,44 @@
 {
   "success": false,
-  "checked_at": "2026-12-18T15:38:03.307819+00:00",
-  "match_date": "2026-12-18",
+  "checked_at": "2026-12-19T13:47:09.042266+00:00",
+  "match_date": "2026-12-19",
   "day_label": "Upcoming",
   "surface_lookup_errors": [],
   "surface_failures": [
     {
-      "match": "Luciano Emanuel Ambrogi vs Bruno Fernandez",
+      "match": "Santiago De la Fuente vs Nicolas Kicker",
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Santiago Rodriguez Taverna vs Alvaro Guillen Meza",
+      "match": "Alvaro Guillen Meza vs Oriol Roca-Batalla",
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Alan Magadan vs Alex Hernandez",
+      "match": "Alex Hernandez vs Mateus De Carvalho Cardoso Alves",
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Eduardo Ribeiro vs Oriol Roca-Batalla",
+      "match": "Bruno Fernandez vs Juan Pablo Ficovich",
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Mateus De Carvalho Cardoso Alves vs Sergio Luis Hernandez Ramirez",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Luis Carlos Alvarez vs Juan Pablo Ficovich",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Hiroki Moriya vs Ognjen Milic",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "James Kent Trotter vs Marat Sharipov",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Gabriel Debru vs Giorgio Tabacco",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Svyatoslav Gulin vs Stefano Travaglia",
+      "match": "Marat Sharipov vs Hiroki Moriya",
       "error": "Event metadata identity mismatch"
     }
   ],
   "surface_assignments": [],
-  "events_found": 10,
+  "events_found": 5,
   "events": [
-    "Luciano Emanuel Ambrogi vs Bruno Fernandez",
-    "Santiago Rodriguez Taverna vs Alvaro Guillen Meza",
-    "Alan Magadan vs Alex Hernandez",
-    "Eduardo Ribeiro vs Oriol Roca-Batalla",
-    "Mateus De Carvalho Cardoso Alves vs Sergio Luis Hernandez Ramirez",
-    "Luis Carlos Alvarez vs Juan Pablo Ficovich",
-    "Hiroki Moriya vs Ognjen Milic",
-    "James Kent Trotter vs Marat Sharipov",
-    "Gabriel Debru vs Giorgio Tabacco",
-    "Svyatoslav Gulin vs Stefano Travaglia"
+    "Santiago De la Fuente vs Nicolas Kicker",
+    "Alvaro Guillen Meza vs Oriol Roca-Batalla",
+    "Alex Hernandez vs Mateus De Carvalho Cardoso Alves",
+    "Bruno Fernandez vs Juan Pablo Ficovich",
+    "Marat Sharipov vs Hiroki Moriya"
   ],
   "spread_markets_found": 0,
   "parser_failures": [],
   "already_live_events": [],
-  "unique_event_pages": 10,
+  "unique_event_pages": 5,
   "unpriced_spread_markets": [],
   "executable_spread_markets": 0,
   "matches_parsed": 0,
