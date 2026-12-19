@@ -1,6 +1,6 @@
 {
   "success": false,
-  "checked_at": "2026-12-19T13:47:09.042266+00:00",
+  "checked_at": "2026-12-19T14:54:15.183120+00:00",
   "match_date": "2026-12-19",
   "day_label": "Upcoming",
   "surface_lookup_errors": [],
@@ -10,11 +10,11 @@
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Alvaro Guillen Meza vs Oriol Roca-Batalla",
+      "match": "Alex Hernandez vs Mateus De Carvalho Cardoso Alves",
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Alex Hernandez vs Mateus De Carvalho Cardoso Alves",
+      "match": "Alvaro Guillen Meza vs Oriol Roca-Batalla",
       "error": "Event metadata identity mismatch"
     },
     {
@@ -30,8 +30,8 @@
   "events_found": 5,
   "events": [
     "Santiago De la Fuente vs Nicolas Kicker",
-    "Alvaro Guillen Meza vs Oriol Roca-Batalla",
     "Alex Hernandez vs Mateus De Carvalho Cardoso Alves",
+    "Alvaro Guillen Meza vs Oriol Roca-Batalla",
     "Bruno Fernandez vs Juan Pablo Ficovich",
     "Marat Sharipov vs Hiroki Moriya"
   ],
