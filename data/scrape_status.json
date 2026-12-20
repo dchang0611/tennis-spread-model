@@ -1,44 +1,24 @@
 {
   "success": false,
-  "checked_at": "2026-12-19T14:54:15.183120+00:00",
-  "match_date": "2026-12-19",
+  "checked_at": "2026-12-20T14:01:15.498741+00:00",
+  "match_date": "2026-12-20",
   "day_label": "Upcoming",
   "surface_lookup_errors": [],
   "surface_failures": [
     {
-      "match": "Santiago De la Fuente vs Nicolas Kicker",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Alex Hernandez vs Mateus De Carvalho Cardoso Alves",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Alvaro Guillen Meza vs Oriol Roca-Batalla",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Bruno Fernandez vs Juan Pablo Ficovich",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Marat Sharipov vs Hiroki Moriya",
+      "match": "Juan Pablo Ficovich vs Mateus De Carvalho Cardoso Alves",
       "error": "Event metadata identity mismatch"
     }
   ],
   "surface_assignments": [],
-  "events_found": 5,
+  "events_found": 1,
   "events": [
-    "Santiago De la Fuente vs Nicolas Kicker",
-    "Alex Hernandez vs Mateus De Carvalho Cardoso Alves",
-    "Alvaro Guillen Meza vs Oriol Roca-Batalla",
-    "Bruno Fernandez vs Juan Pablo Ficovich",
-    "Marat Sharipov vs Hiroki Moriya"
+    "Juan Pablo Ficovich vs Mateus De Carvalho Cardoso Alves"
   ],
   "spread_markets_found": 0,
   "parser_failures": [],
   "already_live_events": [],
-  "unique_event_pages": 5,
+  "unique_event_pages": 1,
   "unpriced_spread_markets": [],
   "executable_spread_markets": 0,
   "matches_parsed": 0,
