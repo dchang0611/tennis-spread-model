@@ -1,6 +1,6 @@
 {
   "complete": true,
-  "checked_at": "2026-12-21T17:30:01.950238+00:00",
+  "checked_at": "2026-12-21T18:40:13.564977+00:00",
   "excluded_from_followup": [
     {
       "date": "2026-09-30",
@@ -23,8 +23,8 @@
       "matches": 0
     },
     "espn": {
-      "ok": false,
-      "error": "IncompleteRead(703096 bytes read)"
+      "ok": true,
+      "matches": 86
     },
     "tennis_explorer": {
       "ok": true,
