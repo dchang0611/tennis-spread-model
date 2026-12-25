@@ -1,6 +1,6 @@
 {
   "complete": true,
-  "checked_at": "2026-12-24T16:10:25.493805+00:00",
+  "checked_at": "2026-12-25T15:25:29.105274+00:00",
   "excluded_from_followup": [
     {
       "date": "2026-09-30",
@@ -12,7 +12,7 @@
   "sources": {
     "season_csv": {
       "ok": true,
-      "matches": 2830
+      "matches": 2845
     },
     "verified_results": {
       "ok": true,
