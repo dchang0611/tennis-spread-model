@@ -1,5 +1,5 @@
 {
   "success": false,
-  "checked_at": "2026-12-29T16:59:04.513718+00:00",
-  "error": "Match feed ends 2026-11-22; lag 37 calendar days exceeds source freshness limit"
+  "checked_at": "2026-12-30T15:44:59.626573+00:00",
+  "error": "Match feed ends 2026-11-22; lag 38 calendar days exceeds source freshness limit"
 }
