@@ -1,6 +1,6 @@
 {
   "complete": true,
-  "checked_at": "2026-12-31T16:59:26.619282+00:00",
+  "checked_at": "2027-01-01T16:18:29.490935+00:00",
   "excluded_from_followup": [
     {
       "date": "2026-09-30",
@@ -11,8 +11,8 @@
   ],
   "sources": {
     "season_csv": {
-      "ok": true,
-      "matches": 2845
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
     },
     "verified_results": {
       "ok": true,

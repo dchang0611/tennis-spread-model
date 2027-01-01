@@ -1,13 +1,137 @@
 {
-  "success": true,
-  "checked_at": "2026-12-31T16:59:35.493438+00:00",
-  "match_date": "2026-12-31",
+  "success": false,
+  "checked_at": "2027-01-01T16:18:40.709022+00:00",
+  "match_date": "2027-01-01",
   "day_label": "Upcoming",
   "surface_lookup_errors": [],
-  "surface_failures": [],
+  "surface_failures": [
+    {
+      "match": "Henrique Rocha vs SoonWoo Kwon",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Stefano Travaglia vs Toby Samuel",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Max Purcell vs Marco Trungelliti",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Alexandre Muller vs Jacob Fearnley",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Grigor Dimitrov vs Zachary Svajda",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Yunchaokete Bu vs Cruz Hewitt",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Lloyd Harris vs Dane Sweeny",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Benjamin Bonzi vs Aidan Mayo",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Philip Sekulic vs Titouan Droguet",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Casey Hoole vs Ethan Quinn",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Nishesh Basavareddy vs Sho Shimabukuro",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Otto Virtanen vs Borna Gojo",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Sebastian Baez vs Nuno Borges",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Alexei Popyrin vs Taylor Fritz",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Ignacio Buse vs Ugo Humbert",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Learner Tien vs Tomas Machac",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Arthur Rinderknech vs Quentin Halys",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "James Duckworth vs Brandon Nakashima",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Jaime Faria vs Deigo Dedura-Palomero",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Adolfo Daniel Vallejo vs Alexander Zverev",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Alex De Minaur vs Thiago Agustin Tirante",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Daniil Medvedev vs Denis Shapovalov",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Adrian Mannarino vs Facundo Diaz Acosta",
+      "error": "Event metadata identity mismatch"
+    }
+  ],
   "surface_assignments": [],
-  "events_found": 0,
-  "events": [],
-  "rows_saved": 0,
-  "error": null
+  "events_found": 23,
+  "events": [
+    "Henrique Rocha vs SoonWoo Kwon",
+    "Stefano Travaglia vs Toby Samuel",
+    "Max Purcell vs Marco Trungelliti",
+    "Alexandre Muller vs Jacob Fearnley",
+    "Grigor Dimitrov vs Zachary Svajda",
+    "Yunchaokete Bu vs Cruz Hewitt",
+    "Lloyd Harris vs Dane Sweeny",
+    "Benjamin Bonzi vs Aidan Mayo",
+    "Philip Sekulic vs Titouan Droguet",
+    "Casey Hoole vs Ethan Quinn",
+    "Nishesh Basavareddy vs Sho Shimabukuro",
+    "Otto Virtanen vs Borna Gojo",
+    "Sebastian Baez vs Nuno Borges",
+    "Alexei Popyrin vs Taylor Fritz",
+    "Ignacio Buse vs Ugo Humbert",
+    "Learner Tien vs Tomas Machac",
+    "Arthur Rinderknech vs Quentin Halys",
+    "James Duckworth vs Brandon Nakashima",
+    "Jaime Faria vs Deigo Dedura-Palomero",
+    "Adolfo Daniel Vallejo vs Alexander Zverev",
+    "Alex De Minaur vs Thiago Agustin Tirante",
+    "Daniil Medvedev vs Denis Shapovalov",
+    "Adrian Mannarino vs Facundo Diaz Acosta"
+  ],
+  "spread_markets_found": 0,
+  "parser_failures": [],
+  "already_live_events": [],
+  "unique_event_pages": 23,
+  "unpriced_spread_markets": [],
+  "executable_spread_markets": 0,
+  "matches_parsed": 0,
+  "partial_coverage": true,
+  "error": "Novig events were found, but no complete paired spread prices were extracted."
 }

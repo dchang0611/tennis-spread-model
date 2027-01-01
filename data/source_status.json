@@ -1,5 +1,5 @@
 {
   "success": false,
-  "checked_at": "2026-12-31T16:59:38.422336+00:00",
-  "error": "Match feed ends 2026-11-22; lag 39 calendar days exceeds source freshness limit"
+  "checked_at": "2027-01-01T16:22:08.616490+00:00",
+  "error": "HTTP Error 404: Not Found"
 }
