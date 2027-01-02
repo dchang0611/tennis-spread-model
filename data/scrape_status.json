@@ -1,56 +1,52 @@
 {
   "success": false,
-  "checked_at": "2027-01-01T17:08:49.336071+00:00",
-  "match_date": "2027-01-01",
+  "checked_at": "2027-01-02T15:00:55.688575+00:00",
+  "match_date": "2027-01-02",
   "day_label": "Upcoming",
   "surface_lookup_errors": [],
   "surface_failures": [
     {
-      "match": "Henrique Rocha vs SoonWoo Kwon",
+      "match": "Henrique Rocha vs Max Purcell",
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Stefano Travaglia vs Toby Samuel",
+      "match": "Yunchaokete Bu vs Stefano Travaglia",
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Max Purcell vs Marco Trungelliti",
+      "match": "Lloyd Harris vs Grigor Dimitrov",
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Alexandre Muller vs Jacob Fearnley",
+      "match": "Otto Virtanen vs Ethan Quinn",
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Grigor Dimitrov vs Zachary Svajda",
+      "match": "Nishesh Basavareddy vs Titouan Droguet",
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Yunchaokete Bu vs Cruz Hewitt",
+      "match": "Jaime Faria vs Deigo Dedura-Palomero",
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Lloyd Harris vs Dane Sweeny",
+      "match": "Stefanos Sakellaridis vs Aleksandar Kovacevic",
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Benjamin Bonzi vs Aidan Mayo",
+      "match": "Marcos Giron vs Thijs Boogaard",
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Philip Sekulic vs Titouan Droguet",
+      "match": "Francesco Passaro vs Kyrian Jacquet",
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Casey Hoole vs Ethan Quinn",
+      "match": "Michael Mmoh vs Jenson Brooksby",
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Nishesh Basavareddy vs Sho Shimabukuro",
-      "error": "Event metadata identity mismatch"
-    },
-    {
-      "match": "Otto Virtanen vs Borna Gojo",
+      "match": "Lorenzo Sonego vs Rei Sakamoto",
       "error": "Event metadata identity mismatch"
     },
     {
@@ -78,10 +74,6 @@
       "error": "Event metadata identity mismatch"
     },
     {
-      "match": "Jaime Faria vs Deigo Dedura-Palomero",
-      "error": "Event metadata identity mismatch"
-    },
-    {
       "match": "Adolfo Daniel Vallejo vs Alexander Zverev",
       "error": "Event metadata identity mismatch"
     },
@@ -96,39 +88,72 @@
     {
       "match": "Adrian Mannarino vs Facundo Diaz Acosta",
       "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Jaume Munar vs Miomir Kecmanovic",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Lorenzo Musetti vs Terence Atmane",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Juncheng Shang vs Zhizhen Zhang",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Valentin Vacherot vs Alex Molcan",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Roman Safiullin vs Zizou Bergs",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Tallon Griekspoor vs Alex Michelsen",
+      "error": "Event metadata identity mismatch"
+    },
+    {
+      "match": "Martin Landaluce vs Chak Lam Coleman Wong",
+      "error": "Event metadata identity mismatch"
     }
   ],
   "surface_assignments": [],
-  "events_found": 23,
+  "events_found": 28,
   "events": [
-    "Henrique Rocha vs SoonWoo Kwon",
-    "Stefano Travaglia vs Toby Samuel",
-    "Max Purcell vs Marco Trungelliti",
-    "Alexandre Muller vs Jacob Fearnley",
-    "Grigor Dimitrov vs Zachary Svajda",
-    "Yunchaokete Bu vs Cruz Hewitt",
-    "Lloyd Harris vs Dane Sweeny",
-    "Benjamin Bonzi vs Aidan Mayo",
-    "Philip Sekulic vs Titouan Droguet",
-    "Casey Hoole vs Ethan Quinn",
-    "Nishesh Basavareddy vs Sho Shimabukuro",
-    "Otto Virtanen vs Borna Gojo",
+    "Henrique Rocha vs Max Purcell",
+    "Yunchaokete Bu vs Stefano Travaglia",
+    "Lloyd Harris vs Grigor Dimitrov",
+    "Otto Virtanen vs Ethan Quinn",
+    "Nishesh Basavareddy vs Titouan Droguet",
+    "Jaime Faria vs Deigo Dedura-Palomero",
+    "Stefanos Sakellaridis vs Aleksandar Kovacevic",
+    "Marcos Giron vs Thijs Boogaard",
+    "Francesco Passaro vs Kyrian Jacquet",
+    "Michael Mmoh vs Jenson Brooksby",
+    "Lorenzo Sonego vs Rei Sakamoto",
     "Sebastian Baez vs Nuno Borges",
     "Alexei Popyrin vs Taylor Fritz",
     "Ignacio Buse vs Ugo Humbert",
     "Learner Tien vs Tomas Machac",
     "Arthur Rinderknech vs Quentin Halys",
     "James Duckworth vs Brandon Nakashima",
-    "Jaime Faria vs Deigo Dedura-Palomero",
     "Adolfo Daniel Vallejo vs Alexander Zverev",
     "Alex De Minaur vs Thiago Agustin Tirante",
     "Daniil Medvedev vs Denis Shapovalov",
-    "Adrian Mannarino vs Facundo Diaz Acosta"
+    "Adrian Mannarino vs Facundo Diaz Acosta",
+    "Jaume Munar vs Miomir Kecmanovic",
+    "Lorenzo Musetti vs Terence Atmane",
+    "Juncheng Shang vs Zhizhen Zhang",
+    "Valentin Vacherot vs Alex Molcan",
+    "Roman Safiullin vs Zizou Bergs",
+    "Tallon Griekspoor vs Alex Michelsen",
+    "Martin Landaluce vs Chak Lam Coleman Wong"
   ],
   "spread_markets_found": 0,
   "parser_failures": [],
   "already_live_events": [],
-  "unique_event_pages": 23,
+  "unique_event_pages": 28,
   "unpriced_spread_markets": [],
   "executable_spread_markets": 0,
   "matches_parsed": 0,
